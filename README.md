@@ -26,7 +26,7 @@ const Walter = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 January 2023 - To: 27 December 2026
+From: 29 January 2023 - To: 28 December 2026
 
 Total Time: 3,392 hrs 6 mins
 
